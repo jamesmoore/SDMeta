@@ -40,5 +40,5 @@
 
 .preformatted {
     font-size: 12px;
-    font-family: Consolas;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "DejaVu Sans Mono", "Ubuntu Mono", "Courier New", monospace;
 }
